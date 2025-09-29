@@ -1,0 +1,834 @@
+.desktop {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  height: 1024px;
+  position: relative;
+}
+
+.desktop .bottom-menu {
+  position: absolute;
+  top: 903px;
+  left: 538px;
+  width: 372px;
+  height: 109px;
+}
+
+.desktop .iconsax-linear {
+  position: absolute;
+  width: 16.41%;
+  height: 60.95%;
+  top: 31.43%;
+  left: 41.79%;
+}
+
+.desktop .vector {
+  position: absolute;
+  width: 83.33%;
+  height: 83.33%;
+  top: 6.83%;
+  left: 6.70%;
+}
+
+.desktop .group {
+  position: absolute;
+  width: 9.95%;
+  height: 44.82%;
+  top: 41.28%;
+  left: 6.41%;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  width: 94.59%;
+  height: 32.75%;
+  top: 67.25%;
+  left: 0;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.desktop .iconsax-linear-home {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 30px;
+  height: 30px;
+}
+
+.desktop .img {
+  position: absolute;
+  width: 83.35%;
+  height: 81.78%;
+  top: 5.77%;
+  left: 4.99%;
+}
+
+.desktop .vector-2 {
+  position: absolute;
+  width: 20.83%;
+  height: 20.83%;
+  top: 40.42%;
+  left: 36.25%;
+}
+
+.desktop .div {
+  position: absolute;
+  width: 12.90%;
+  height: 44.82%;
+  top: 41.28%;
+  left: 66.67%;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  width: 81.25%;
+  height: 32.75%;
+  top: 67.25%;
+  left: 0;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.desktop .iconsax-linear-book {
+  position: absolute;
+  top: 0;
+  left: 16px;
+  width: 30px;
+  height: 30px;
+}
+
+.desktop .vector-3 {
+  position: absolute;
+  width: 83.33%;
+  height: 77.79%;
+  top: 7.76%;
+  left: 5.00%;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  width: 10.56%;
+  height: 44.82%;
+  top: 41.28%;
+  left: 23.85%;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  width: 94.17%;
+  height: 32.75%;
+  top: 67.25%;
+  left: 0;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.desktop .iconsax-linear-milk {
+  position: absolute;
+  top: 0;
+  left: 7px;
+  width: 30px;
+  height: 30px;
+}
+
+.desktop .vector-4 {
+  position: absolute;
+  width: 50.00%;
+  height: 33.42%;
+  top: 54.92%;
+  left: 21.67%;
+}
+
+.desktop .vector-5 {
+  position: absolute;
+  width: 50.00%;
+  height: 58.33%;
+  top: 5.00%;
+  left: 21.67%;
+}
+
+.desktop .group-3 {
+  position: absolute;
+  width: 12.22%;
+  height: 44.82%;
+  top: 41.28%;
+  left: 85.90%;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  width: 59.39%;
+  height: 32.75%;
+  top: 67.25%;
+  left: 0;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.desktop .iconsax-linear-2 {
+  position: absolute;
+  top: 0;
+  left: 13px;
+  width: 30px;
+  height: 30px;
+}
+
+.desktop .vector-6 {
+  position: absolute;
+  width: 83.33%;
+  height: 83.33%;
+  top: 5.00%;
+  left: 5.00%;
+}
+
+.desktop .vector-7 {
+  position: absolute;
+  width: 37.50%;
+  height: 18.75%;
+  top: 35.00%;
+  left: 27.92%;
+}
+
+.desktop .home-cards {
+  position: absolute;
+  top: 356px;
+  left: 112px;
+  width: 1189px;
+  height: 450px;
+}
+
+.desktop .track-card {
+  position: absolute;
+  width: 31.45%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border-radius: 20px;
+  background-image: url(./img/image.png);
+  background-size: 100% 100%;
+}
+
+.desktop .track-card-2 {
+  left: 34.28%;
+  position: absolute;
+  width: 31.45%;
+  height: 100%;
+  top: 0;
+  border-radius: 20px;
+  background-image: url(./img/mask-group-2.png);
+  background-size: 100% 100%;
+}
+
+.desktop .track-card-3 {
+  left: 68.55%;
+  position: absolute;
+  width: 31.45%;
+  height: 100%;
+  top: 0;
+  border-radius: 20px;
+  background-image: url(./img/mask-group.png);
+  background-size: 100% 100%;
+}
+
+.desktop .calendar {
+  position: absolute;
+  top: 156px;
+  left: 15px;
+  width: 612px;
+  height: 153px;
+}
+
+.desktop .group-4 {
+  position: absolute;
+  width: 19.25%;
+  height: 99.20%;
+  top: 0;
+  left: 0;
+}
+
+.desktop .rectangle {
+  width: 94.91%;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 14px;
+  position: absolute;
+  height: 100%;
+  top: 0;
+}
+
+.desktop .flexcontainer {
+  left: 31px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  position: absolute;
+  width: 48px;
+  height: 71px;
+  top: 13px;
+}
+
+.desktop .text-i {
+  position: relative;
+  align-self: stretch;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #5371db;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 16px;
+}
+
+.desktop .span {
+  color: #454545;
+}
+
+.desktop .text-wrapper-5 {
+  color: #454545;
+  font-size: 40px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  width: 60.21%;
+  height: 10.48%;
+  top: 67.74%;
+  left: 28.57%;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-7 {
+  width: 60.21%;
+  height: 10.48%;
+  top: 81.45%;
+  left: 28.57%;
+  color: #454545;
+  font-size: 10px;
+  line-height: normal;
+  position: absolute;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.desktop .pill {
+  position: absolute;
+  width: 12.25%;
+  height: 9.68%;
+  top: 68.55%;
+  left: 10.21%;
+}
+
+.desktop .assignment-ind {
+  position: absolute;
+  width: 13.27%;
+  height: 10.48%;
+  top: 81.45%;
+  left: 10.21%;
+}
+
+.desktop .group-5 {
+  position: absolute;
+  width: 18.92%;
+  height: 99.20%;
+  top: 0;
+  left: 20.43%;
+}
+
+.desktop .rectangle-2 {
+  width: 96.55%;
+  left: 0;
+  background-color: #ca8a96;
+  position: absolute;
+  height: 100%;
+  top: 0;
+  border-radius: 14px;
+}
+
+.desktop .span-wrapper {
+  color: #ffffff;
+  position: relative;
+  align-self: stretch;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 16px;
+}
+
+.desktop .text-wrapper-8 {
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.desktop .text-wrapper-9 {
+  font-size: 40px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-10 {
+  width: 61.25%;
+  height: 10.48%;
+  top: 67.74%;
+  left: 29.07%;
+  color: #ffffff;
+  font-size: 10px;
+  line-height: normal;
+  position: absolute;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.desktop .pill-2 {
+  position: absolute;
+  width: 12.46%;
+  height: 9.68%;
+  top: 68.55%;
+  left: 10.38%;
+}
+
+.desktop .group-6 {
+  position: absolute;
+  width: 18.92%;
+  height: 99.20%;
+  top: 0;
+  left: 40.86%;
+}
+
+.desktop .rectangle-3 {
+  width: 96.55%;
+  left: 0;
+  background-color: #ffffff;
+  position: absolute;
+  height: 100%;
+  top: 0;
+  border-radius: 14px;
+}
+
+.desktop .text-wrapper-11 {
+  width: 61.25%;
+  height: 10.48%;
+  top: 67.74%;
+  left: 29.07%;
+  color: #454545;
+  font-size: 10px;
+  line-height: normal;
+  position: absolute;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.desktop .assignment-ind-2 {
+  width: 13.50%;
+  left: 10.38%;
+  position: absolute;
+  height: 10.48%;
+  top: 81.45%;
+}
+
+.desktop .group-7 {
+  position: absolute;
+  width: 27.93%;
+  height: 99.20%;
+  top: 0;
+  left: 52.61%;
+}
+
+.desktop .rectangle-4 {
+  width: 65.41%;
+  left: 31.08%;
+  background-color: #ffffff;
+  position: absolute;
+  height: 100%;
+  top: 0;
+  border-radius: 14px;
+}
+
+.desktop .flexcontainer-i {
+  left: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  position: absolute;
+  width: 48px;
+  height: 71px;
+  top: 13px;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  width: 41.50%;
+  height: 10.48%;
+  top: 67.74%;
+  left: 50.77%;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  width: 41.50%;
+  height: 10.48%;
+  top: 81.45%;
+  left: 50.77%;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 10px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .nest-true-radiant {
+  position: absolute;
+  top: 85px;
+  left: 0;
+  width: 12px;
+  height: 12px;
+}
+
+.desktop .assignment-ind-3 {
+  width: 9.14%;
+  left: 38.11%;
+  position: absolute;
+  height: 10.48%;
+  top: 81.45%;
+}
+
+.desktop .group-8 {
+  position: absolute;
+  width: 18.60%;
+  height: 99.20%;
+  top: 0;
+  left: 81.73%;
+}
+
+.desktop .rectangle-5 {
+  width: 98.24%;
+  left: 0;
+  background-color: #ffffff;
+  position: absolute;
+  height: 100%;
+  top: 0;
+  border-radius: 14px;
+}
+
+.desktop .p {
+  color: #454545;
+  position: relative;
+  align-self: stretch;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 16px;
+}
+
+.desktop .text-wrapper-14 {
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #454545;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.desktop .med-calendar {
+  position: absolute;
+  top: 44px;
+  left: 46px;
+  width: 588px;
+  height: 79px;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  width: 47.04%;
+  height: 53.85%;
+  top: 23.08%;
+  left: 0;
+  font-family: "Quicksand-Bold", Helvetica;
+  font-weight: 700;
+  color: #7f5d64;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-6 {
+  width: 34.08%;
+  left: 65.92%;
+  background-color: #ffffff4c;
+  border-radius: 50px;
+  border: 1px solid;
+  border-color: #e8bdc7;
+  position: absolute;
+  height: 100%;
+  top: 0;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  width: 17.46%;
+  height: 53.85%;
+  top: 23.08%;
+  left: 69.30%;
+  font-family: "Quicksand-Bold", Helvetica;
+  font-weight: 700;
+  color: #7d6c6f;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .calendar-month {
+  position: absolute;
+  width: 6.76%;
+  height: 61.54%;
+  top: 20.51%;
+  left: 89.30%;
+}
+
+.desktop .ellipse {
+  position: absolute;
+  width: 8.41%;
+  height: 12.07%;
+  top: 2.21%;
+  left: 90.39%;
+  transform: rotate(-0.62deg);
+}
+
+.desktop .ellipse-2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  transform: rotate(0.62deg);
+  object-fit: cover;
+}
+
+.desktop .meal-log {
+  position: absolute;
+  top: 142px;
+  left: 755px;
+  width: 528px;
+  height: 128px;
+}
+
+.desktop .text-wrapper-17 {
+  width: 27.75%;
+  height: 15.29%;
+  top: 63.53%;
+  left: 7.42%;
+  color: #7c8645;
+  font-size: 12px;
+  line-height: 14px;
+  position: absolute;
+  font-family: "Quicksand-SemiBold", Helvetica;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.desktop .element-kcal {
+  position: absolute;
+  width: 23.90%;
+  height: 32.94%;
+  top: 25.88%;
+  left: 6.59%;
+  font-family: "Quicksand-Bold", Helvetica;
+  font-weight: 700;
+  color: #454545;
+  font-size: 36px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: 20px;
+}
+
+.desktop .text-wrapper-18 {
+  font-family: "Quicksand-Bold", Helvetica;
+  font-weight: 700;
+  color: #454545;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: 20px;
+}
+
+.desktop .text-wrapper-19 {
+  font-size: 16px;
+}
+
+.desktop .ellipse-3 {
+  position: absolute;
+  width: 13.19%;
+  height: 56.47%;
+  top: 19.22%;
+  left: 56.13%;
+  object-fit: cover;
+}
+
+.desktop .ellipse-4 {
+  position: absolute;
+  width: 13.19%;
+  height: 56.47%;
+  top: 19.22%;
+  left: 62.45%;
+  object-fit: cover;
+}
+
+.desktop .ellipse-5 {
+  position: absolute;
+  width: 13.19%;
+  height: 56.47%;
+  top: 19.22%;
+  left: 69.32%;
+  object-fit: cover;
+}
+
+.desktop .ellipse-6 {
+  position: absolute;
+  width: 13.19%;
+  height: 56.47%;
+  top: 19.22%;
+  left: 75.36%;
+  object-fit: cover;
+}
+
+.desktop .group-9 {
+  position: absolute;
+  width: 13.53%;
+  height: 56.31%;
+  top: 20.00%;
+  left: 81.59%;
+}
+
+.desktop .ellipse-7 {
+  position: absolute;
+  width: 97.20%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #90af13;
+  border-radius: 34.71px / 36.04px;
+}
+
+.desktop .text-wrapper-20 {
+  position: absolute;
+  width: 32.20%;
+  height: 33.30%;
+  top: 20.89%;
+  left: 26.40%;
+  font-family: "Quicksand-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.desktop .podcaste {
+  position: absolute;
+  top: 857px;
+  left: 51px;
+  width: 402px;
+  height: 110px;
+}
+
+.desktop .rectangle-7 {
+  width: 97.51%;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 25px #d693cd;
+  position: absolute;
+  height: 100%;
+  top: 0;
+}
+
+.desktop .recommended-for-you {
+  position: absolute;
+  width: 61.50%;
+  height: 57.58%;
+  top: 25.76%;
+  left: 7.20%;
+  font-family: "Quicksand-Bold", Helvetica;
+  font-weight: 400;
+  color: #594a5b;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 16px;
+}
+
+.desktop .text-wrapper-21 {
+  font-weight: 700;
+}
+
+.desktop .text-wrapper-22 {
+  font-family: "Quicksand-Regular", Helvetica;
+  font-size: 12px;
+}
+
+.desktop .iconsax-linear-3 {
+  position: absolute;
+  top: 13px;
+  left: 294px;
+  width: 40px;
+  height: 40px;
+}
+
+.desktop .vector-8 {
+  position: absolute;
+  width: 83.33%;
+  height: 83.33%;
+  top: 5.83%;
+  left: 5.83%;
+}
+
+.desktop .vector-9 {
+  position: absolute;
+  width: 22.91%;
+  height: 24.41%;
+  top: 45.50%;
+  left: 38.12%;
+}
